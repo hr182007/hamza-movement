@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HAMZA — The Movement for Parke</title>
+<meta name="description" content="The HAMZA varsity sweatshirt. 100% of profits donated to support Parke.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#faf4e6; --paper:#f3ead6; --navy:#18274c; --ink:#121a30;
+    --pink:#f2b8c6; --grey:#b9bfc9; --sage:#b9c7a8; --red:#b8333a;
+    --shirt:var(--grey);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"DM Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
+  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.07;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+  /* nav */
+  nav{position:sticky;top:0;z-index:50;background:rgba(250,244,230,.85);backdrop-filter:blur(10px);border-bottom:1.5px solid var(--navy)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-family:"Alfa Slab One",serif;font-size:26px;letter-spacing:.04em;color:var(--navy);text-decoration:none}
+  nav ul{display:flex;gap:28px;list-style:none;font-weight:500;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
+  nav ul a{text-decoration:none}
+  nav ul a:hover{color:var(--red)}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:var(--cream);border:none;border-radius:999px;
+    padding:14px 26px;font:700 14px "DM Sans";letter-spacing:.1em;text-transform:uppercase;text-decoration:none;cursor:pointer;
+    transition:transform .2s, box-shadow .2s;box-shadow:4px 4px 0 var(--red)}
+  .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--red)}
+  .btn.ghost{background:transparent;color:var(--navy);border:1.5px solid var(--navy);box-shadow:none}
+  @media (max-width:760px){nav ul{display:none}}
+
+  /* hero */
+  .hero{position:relative;padding:72px 0 40px;overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
+  .kicker{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+  .kicker::before{content:"";width:28px;height:2px;background:currentColor}
+  h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(52px,7.4vw,104px);line-height:.92;letter-spacing:-.02em;color:var(--navy);margin:18px 0 22px}
+  h1 em{color:var(--red)}
+  .lede{font-size:19px;line-height:1.55;max-width:470px;color:#33405f}
+  .hero .ctas{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
+  .pledge-pill{margin-top:34px;display:inline-flex;align-items:center;gap:12px;border:1.5px dashed var(--navy);border-radius:14px;padding:12px 18px;font-size:14px}
+  .pledge-pill b{font-family:"Alfa Slab One";font-size:26px;color:var(--red);font-weight:400}
+  .stage{position:relative;aspect-ratio:1/1.02;display:grid;place-items:center}
+  .stage .disc{position:absolute;inset:6%;border-radius:50%;background:var(--navy)}
+  .stage .ring{position:absolute;inset:0;animation:spin 28s linear infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .shirt{position:relative;width:86%;transition:transform .15s ease-out;filter:drop-shadow(0 30px 30px rgba(0,0,0,.28))}
+  .shirt svg{width:100%;display:block}
+  .shirt .mark{position:absolute;left:50%;top:28%;width:46%;transform:translateX(-50%)}
+  @media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.stage{max-width:520px;margin:0 auto}}
+
+  /* marquee */
+  .marquee{background:var(--navy);color:var(--cream);overflow:hidden;border-block:1.5px solid var(--navy);transform:rotate(-1.2deg);margin:40px -20px}
+  .marquee div{display:flex;gap:48px;white-space:nowrap;padding:16px 0;width:max-content;animation:slide 30s linear infinite;
+    font-family:"Alfa Slab One";font-size:26px;letter-spacing:.06em}
+  .marquee span:nth-child(even){color:var(--pink)}
+  @keyframes slide{to{transform:translateX(-50%)}}
+
+  section{padding:96px 0}
+  h2{font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(40px,5vw,68px);line-height:1;color:var(--navy);letter-spacing:-.01em}
+  h2 em{color:var(--red)}
+  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:48px;flex-wrap:wrap}
+  .sec-head p{max-width:420px;font-size:17px;line-height:1.55;color:#33405f}
+
+  /* manifesto */
+  .manifesto .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .card{background:var(--paper);border:1.5px solid var(--navy);border-radius:22px;padding:30px;position:relative;transition:transform .25s}
+  .card:hover{transform:translateY(-6px) rotate(-.6deg)}
+  .card .num{font-family:"Alfa Slab One";font-size:56px;color:var(--navy);-webkit-text-stroke:0;opacity:.12;position:absolute;right:20px;top:10px}
+  .card h3{font-family:"DM Serif Display";font-weight:400;font-size:30px;color:var(--navy);margin-bottom:10px}
+  .card p{line-height:1.6;color:#33405f}
+  @media (max-width:860px){.manifesto .grid{grid-template-columns:1fr}}
+
+  /* drop */
+  .drop{background:var(--navy);color:var(--cream);border-radius:40px;margin:0 16px}
+  .drop h2{color:var(--cream)} .drop h2 em{color:var(--pink)}
+  .drop .sec-head p{color:#c9d0e2}
+  .product{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
+  .product .viewer{background:var(--shirtbg,#e7e2d6);border-radius:28px;padding:30px;position:relative;transition:background .4s}
+  .product .viewer .shirt{width:100%;margin:0 auto}
+  .tag{position:absolute;top:22px;left:22px;background:var(--red);color:#fff;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border-radius:999px;transform:rotate(-4deg);z-index:2}
+  .info h3{font-family:"DM Serif Display";font-weight:400;font-size:44px;line-height:1}
+  .price{font-family:"Alfa Slab One";font-size:34px;color:var(--pink);margin:14px 0 6px}
+  .price small{font-family:"DM Sans";font-size:14px;color:#c9d0e2;letter-spacing:.04em}
+  .label{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#c9d0e2;margin:26px 0 12px}
+  .swatches{display:flex;gap:12px}
+  .sw{width:44px;height:44px;border-radius:50%;border:3px solid transparent;outline:1.5px solid rgba(255,255,255,.35);cursor:pointer;transition:transform .2s}
+  .sw:hover{transform:scale(1.1)}
+  .sw.on{border-color:var(--navy);outline:2px solid var(--cream)}
+  .sizes{display:flex;gap:10px;flex-wrap:wrap}
+  .sz{min-width:54px;padding:12px 0;border-radius:12px;border:1.5px solid rgba(250,244,230,.4);background:none;color:var(--cream);font:700 14px "DM Sans";cursor:pointer}
+  .sz.on,.sz:hover{background:var(--cream);color:var(--navy)}
+  .drop .btn{background:var(--pink);color:var(--navy);box-shadow:4px 4px 0 var(--cream);margin-top:30px}
+  .drop .btn:hover{box-shadow:6px 6px 0 var(--cream)}
+  .specs{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;font-size:14px;color:#c9d0e2}
+  .specs li{list-style:none;padding-left:18px;position:relative}
+  .specs li::before{content:"✦";position:absolute;left:0;color:var(--pink);font-size:11px;top:2px}
+  @media (max-width:860px){.product{grid-template-columns:1fr}}
+
+  /* money */
+  .money .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .big100{font-family:"Alfa Slab One";font-size:clamp(130px,19vw,260px);line-height:.8;color:var(--red);letter-spacing:-.03em;margin-top:28px}
+  .big100 span{font-size:.45em;vertical-align:top}
+  .flow{display:flex;flex-direction:column;gap:14px}
+  .step{display:flex;gap:18px;align-items:flex-start;padding:20px 22px;border:1.5px solid var(--navy);border-radius:18px;background:var(--paper)}
+  .step .dot{flex:none;width:42px;height:42px;border-radius:50%;background:var(--navy);color:var(--cream);display:grid;place-items:center;font-family:"Alfa Slab One"}
+  .step h4{font-size:17px;color:var(--navy);margin-bottom:4px}
+  .step p{font-size:15px;line-height:1.5;color:#33405f}
+  .bar{margin-top:26px;height:22px;border-radius:999px;border:1.5px solid var(--navy);overflow:hidden;display:flex;font-size:11px;font-weight:700;letter-spacing:.1em}
+  .bar div{display:grid;place-items:center;color:var(--cream)}
+  .barkey{display:flex;justify-content:space-between;font-size:13px;margin-top:8px;color:#33405f}
+  @media (max-width:860px){.money .split{grid-template-columns:1fr}}
+
+  /* faq */
+  details{border-bottom:1.5px solid var(--navy);padding:22px 0}
+  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;font-family:"DM Serif Display";font-size:26px;color:var(--navy)}
+  summary::after{content:"+";font-family:"DM Sans";transition:transform .25s}
+  details[open] summary::after{transform:rotate(45deg)}
+  details p{margin-top:12px;line-height:1.6;max-width:720px;color:#33405f}
+
+  /* join */
+  .join{text-align:center}
+  .join .mark-big{width:min(560px,90%);margin:0 auto 30px;display:block;filter:drop-shadow(0 12px 0 rgba(24,39,76,.15))}
+  footer{background:var(--ink);color:#aab3c9;padding:40px 0;font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+  footer b{color:var(--cream);font-family:"Alfa Slab One";font-weight:400;font-size:18px;letter-spacing:.05em}
+
+  .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s, transform .8s}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="sweat" viewBox="0 0 600 560">
+      <!-- body + sleeves -->
+      <path d="M210 40 Q300 70 390 40 L470 70 Q520 90 540 150 L590 400 Q595 425 572 432 L520 446 Q500 450 494 428 L455 250 L452 520 Q452 540 432 540 L168 540 Q148 540 148 520 L145 250 L106 428 Q100 450 80 446 L28 432 Q5 425 10 400 L60 150 Q80 90 130 70 Z"
+            fill="currentColor"/>
+      <!-- shading -->
+      <path d="M145 250 L148 520 Q148 540 168 540 L200 540 L190 260 Z" fill="#000" opacity=".06"/>
+      <path d="M455 250 L452 520 Q452 540 432 540 L400 540 L410 260 Z" fill="#000" opacity=".08"/>
+      <!-- mock neck -->
+      <path d="M210 40 Q300 70 390 40 L388 8 Q300 30 212 8 Z" fill="currentColor"/>
+      <path d="M212 8 Q300 30 388 8" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="3"/>
+      <path d="M210 40 Q300 70 390 40" fill="none" stroke="#000" stroke-opacity=".15" stroke-width="3"/>
+      <!-- rib cuffs & hem -->
+      <path d="M150 505 L450 505" stroke="#000" stroke-opacity=".14" stroke-width="3"/>
+      <path d="M30 410 L88 426 M512 426 L570 410" stroke="#000" stroke-opacity=".14" stroke-width="3"/>
+      <!-- seams -->
+      <path d="M130 70 Q145 160 145 250 M470 70 Q455 160 455 250" fill="none" stroke="#000" stroke-opacity=".1" stroke-width="2.5"/>
+    </symbol>
+  </defs>
+</svg>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#">HAMZA</a>
+    <ul>
+      <li><a href="#movement">Movement</a></li>
+      <li><a href="#drop">The Drop</a></li>
+      <li><a href="#money">The Money</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+    <a class="btn" href="#drop">Shop</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Drop 001 · Athens, GA</span>
+      <h1>Wear the<br><em>movement.</em></h1>
+      <p class="lede">The HAMZA varsity sweatshirt: heavyweight fleece, arched varsity letters, made for anyone who's riding with Parke.</p>
+      <div class="ctas">
+        <a class="btn" href="#drop">Get the sweatshirt →</a>
+        <a class="btn ghost" href="#money">Where the money goes</a>
+      </div>
+      <div class="pledge-pill"><b>100%</b> of profits donated to support Parke.</div>
+    </div>
+    <div class="stage" id="stage">
+      <div class="disc"></div>
+      <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
+        <defs><path id="circ" d="M100,100 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0"/></defs>
+        <text font-family="DM Sans" font-weight="700" font-size="9.2" letter-spacing="3.4" fill="#18274c">
+          <textPath href="#circ">THE MOVEMENT FOR PARKE ✦ HAMZA ✦ EST. 2026 ✦ 100% DONATED ✦</textPath>
+        </text>
+      </svg>
+      <div class="shirt" id="heroShirt" style="color:#a3a6aa">
+        <svg viewBox="0 0 600 560"><use href="#sweat"/></svg>
+        <img class="mark" src="assets/hamza-mark.png" alt="HAMZA varsity lettering">
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true"><div>
+  <span>HAMZA</span><span>✦ FOR PARKE ✦</span><span>100% DONATED</span><span>✦ EST. 2026 ✦</span><span>WEAR THE MOVEMENT</span><span>✦ DROP 001 ✦</span>
+  <span>HAMZA</span><span>✦ FOR PARKE ✦</span><span>100% DONATED</span><span>✦ EST. 2026 ✦</span><span>WEAR THE MOVEMENT</span><span>✦ DROP 001 ✦</span>
+</div></div>
+
+<section class="manifesto" id="movement">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Pick a side.<br><em>We picked Parke.</em></h2>
+      <p>Some people want to start something new. We're backing the sweatshirt that started it all, and every sale proves it.</p>
+    </div>
+    <div class="grid">
+      <div class="card reveal"><span class="num">01</span><h3>Loyalty</h3><p>Parke made the mockneck the thing to wear. This movement is for everyone who already knows that.</p></div>
+      <div class="card reveal"><span class="num">02</span><h3>Every dollar</h3><p>Nobody gets paid from this. After Printify's production and shipping costs, the rest goes to Parke.</p></div>
+      <div class="card reveal"><span class="num">03</span><h3>Wear it loud</h3><p>Arched varsity letters across the chest. You'll be seen from across Tate Plaza.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="drop" id="drop">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <h2>Drop <em>001.</em></h2>
+      <p>Made to order by Printify, so nothing goes to waste. Pick your color and size.</p>
+    </div>
+    <div class="product reveal">
+      <div class="viewer" id="viewer">
+        <span class="tag">For Parke</span>
+        <div class="shirt" id="prodShirt" style="color:#a3a6aa">
+          <svg viewBox="0 0 600 560"><use href="#sweat"/></svg>
+          <img class="mark" src="assets/hamza-mark.png" alt="">
+        </div>
+      </div>
+      <div class="info">
+        <h3>The HAMZA<br>Varsity Sweatshirt</h3>
+        <div class="price">$55 <small>· profits → Parke</small></div>
+        <div class="label">Color — <span id="colorName">Sport Grey</span></div>
+        <div class="swatches" id="swatches">
+          <button class="sw on" style="background:#a3a6aa" data-c="#a3a6aa" data-bg="#e7e2d6" data-n="Sport Grey" aria-label="Sport Grey"></button>
+          <button class="sw" style="background:#e4c6d4" data-c="#e4c6d4" data-bg="#fbe3e9" data-n="Light Pink" aria-label="Light Pink"></button>
+          <button class="sw" style="background:#dcd2be" data-c="#dcd2be" data-bg="#d9cfb8" data-n="Sand" aria-label="Sand"></button>
+          <button class="sw" style="background:#a4b3c9" data-c="#a4b3c9" data-bg="#e2e7ef" data-n="Light Blue" aria-label="Light Blue"></button>
+          <button class="sw" style="background:#5b2b42" data-c="#5b2b42" data-bg="#e8cfd1" data-n="Maroon" aria-label="Maroon"></button>
+        </div>
+        <div class="label">Size</div>
+        <div class="sizes" id="sizes">
+          <button class="sz">S</button><button class="sz on">M</button><button class="sz">L</button><button class="sz">XL</button><button class="sz">2XL</button><button class="sz">3XL</button>
+        </div>
+        <!-- Checkout is handled by the Printify Pop-Up Store -->
+        <a class="btn" id="buy" href="https://hamza-movement.printify.me/products" data-store="https://hamza-movement.printify.me/products" target="_blank" rel="noopener">Buy now →</a>
+        <ul class="specs">
+          <li>Heavyweight cotton/poly fleece</li><li>Relaxed, oversized fit</li>
+          <li>Printed on demand</li><li>Ships in about 1 to 2 weeks</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="money" id="money">
+  <div class="wrap split">
+    <div class="reveal">
+      <span class="kicker">Where the money goes</span>
+      <div class="big100">100<span>%</span></div>
+      <h2 style="margin-top:14px">of profits,<br><em>donated to Parke.</em></h2>
+      <div class="bar" aria-label="Price breakdown">
+        <div style="width:46%;background:var(--navy)">~$25 MAKE + SHIP</div>
+        <div style="width:54%;background:var(--red)">~$30 → PARKE</div>
+      </div>
+      <div class="barkey"><span>Printify's costs (approx.)</span><span>Everything else → Parke</span></div>
+    </div>
+    <div class="flow reveal">
+      <div class="step"><div class="dot">1</div><div><h4>You order</h4><p>You buy a HAMZA sweatshirt from the official store.</p></div></div>
+      <div class="step"><div class="dot">2</div><div><h4>Printify makes it</h4><p>Part of the price pays Printify to print and ship your sweatshirt. That's the only cost.</p></div></div>
+      <div class="step"><div class="dot">3</div><div><h4>The profit is set aside</h4><p>Every dollar of profit is tracked. Nobody keeps any of it.</p></div></div>
+      <div class="step"><div class="dot">4</div><div><h4>It all goes to Parke</h4><p>When the drop closes, 100% of the profit is donated in support of Parke, and we post the total here.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 class="reveal" style="margin-bottom:30px">Questions</h2>
+    <details><summary>Is this official Parke merch?</summary><p>No. HAMZA is an independent, fan-run movement. It isn't affiliated with or endorsed by PARKE or Chelsea Parke. We just love the brand.</p></details>
+    <details><summary>Where exactly does my money go?</summary><p>Printify takes its cost to make and ship your sweatshirt. All profit after that is donated in support of Parke. Nobody running this movement keeps any of it.</p></details>
+    <details><summary>When will it ship?</summary><p>Each sweatshirt is printed to order. Most orders arrive within about 1 to 2 weeks.</p></details>
+    <details><summary>How does it fit?</summary><p>Relaxed and slightly oversized. Size down if you want a closer fit.</p></details>
+  </div>
+</section>
+
+<section class="join">
+  <div class="wrap reveal">
+    <img class="mark-big" src="assets/hamza-mark.png" alt="HAMZA — The Movement for Parke">
+    <a class="btn" href="#drop">Join the movement →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><b>HAMZA</b><br>The Movement for Parke · Est. 2026</div>
+    <div style="max-width:520px">Fan-made and independent. Not affiliated with, sponsored by, or endorsed by PARKE or Chelsea Parke. "PARKE" is a trademark of its owner.</div>
+  </div>
+</footer>
+
+<script>
+  // color swatches
+  const prod = document.getElementById('prodShirt'), hero = document.getElementById('heroShirt'), viewer = document.getElementById('viewer');
+  document.getElementById('swatches').addEventListener('click', e => {
+    const b = e.target.closest('.sw'); if (!b) return;
+    document.querySelectorAll('.sw').forEach(s => s.classList.toggle('on', s === b));
+    prod.style.color = b.dataset.c; viewer.style.setProperty('--shirtbg', b.dataset.bg);
+    document.getElementById('colorName').textContent = b.dataset.n;
+  });
+  document.getElementById('sizes').addEventListener('click', e => {
+    const b = e.target.closest('.sz'); if (!b) return;
+    document.querySelectorAll('.sz').forEach(s => s.classList.toggle('on', s === b));
+  });
+  // hero shirt cycles colors
+  const cycle = ['#a3a6aa', '#e4c6d4', '#dcd2be', '#a4b3c9', '#5b2b42']; let ci = 0;
+  hero.style.transition = 'color .8s, transform .15s ease-out';
+  setInterval(() => { ci = (ci + 1) % cycle.length; hero.style.color = cycle[ci]; }, 2600);
+  // tilt
+  const stage = document.getElementById('stage');
+  stage.addEventListener('mousemove', e => {
+    const r = stage.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    hero.style.transform = `perspective(900px) rotateY(${x * 14}deg) rotateX(${-y * 10}deg)`;
+  });
+  stage.addEventListener('mouseleave', () => hero.style.transform = '');
+  // buy button
+  const buy = document.getElementById('buy');
+  buy.addEventListener('click', e => { if (!buy.dataset.store) { e.preventDefault(); buy.textContent = 'Dropping soon ✦'; } else buy.href = buy.dataset.store; });
+  // reveal on scroll
+  const io = new IntersectionObserver(es => es.forEach(en => en.isIntersecting && en.target.classList.add('in')), { threshold: .15 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
