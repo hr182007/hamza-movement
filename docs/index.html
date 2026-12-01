@@ -3,339 +3,270 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HAMZA — The Movement for Parke</title>
-<meta name="description" content="The HAMZA varsity sweatshirt. 100% of profits donated to support Parke.">
+<title>HAMZA — Drop 001 Varsity Crewneck</title>
+<meta name="description" content="HAMZA Drop 001. The Varsity Crewneck in five colors. Profits donated.">
+<meta property="og:title" content="HAMZA — Drop 001">
+<meta property="og:image" content="img/sand-lifestyle-2.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@1,500&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --cream:#faf4e6; --paper:#f3ead6; --navy:#18274c; --ink:#121a30;
-    --pink:#f2b8c6; --grey:#b9bfc9; --sage:#b9c7a8; --red:#b8333a;
-    --shirt:var(--grey);
-  }
+  :root{--ink:#0a0a0a;--mute:#6f6f6f;--line:#e5e5e5;--wash:#f5f5f3;--white:#fff}
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:"DM Sans",system-ui,sans-serif;background:var(--cream);color:var(--ink);overflow-x:hidden}
-  body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.07;
-    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-  a{color:inherit}
-  .wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+  body{font:400 15px/1.5 "Inter Tight",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--white);-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  img{display:block;width:100%;height:100%;object-fit:cover}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  .cap{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase}
+  .pad{padding-left:max(24px,4vw);padding-right:max(24px,4vw)}
 
-  /* nav */
-  nav{position:sticky;top:0;z-index:50;background:rgba(250,244,230,.85);backdrop-filter:blur(10px);border-bottom:1.5px solid var(--navy)}
-  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .logo{font-family:"Alfa Slab One",serif;font-size:26px;letter-spacing:.04em;color:var(--navy);text-decoration:none}
-  nav ul{display:flex;gap:28px;list-style:none;font-weight:500;font-size:14px;letter-spacing:.08em;text-transform:uppercase}
-  nav ul a{text-decoration:none}
-  nav ul a:hover{color:var(--red)}
-  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--navy);color:var(--cream);border:none;border-radius:999px;
-    padding:14px 26px;font:700 14px "DM Sans";letter-spacing:.1em;text-transform:uppercase;text-decoration:none;cursor:pointer;
-    transition:transform .2s, box-shadow .2s;box-shadow:4px 4px 0 var(--red)}
-  .btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--red)}
-  .btn.ghost{background:transparent;color:var(--navy);border:1.5px solid var(--navy);box-shadow:none}
-  @media (max-width:760px){nav ul{display:none}}
+  /* bar + header */
+  .bar{background:var(--ink);color:#fff;text-align:center;padding:9px 16px}
+  header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  header .in{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:60px}
+  header nav{display:flex;gap:28px}
+  header nav a,.hdr-r a{font-size:13px;font-weight:500}
+  header nav a:hover,.hdr-r a:hover{color:var(--mute)}
+  .mark{font-weight:800;font-size:22px;letter-spacing:.28em;padding-left:.28em}
+  .hdr-r{display:flex;justify-content:flex-end;gap:24px}
+  @media (max-width:720px){header nav{display:none}header .in{grid-template-columns:auto 1fr}.mark{font-size:19px}}
 
   /* hero */
-  .hero{position:relative;padding:72px 0 40px;overflow:hidden}
-  .hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center}
-  .kicker{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
-  .kicker::before{content:"";width:28px;height:2px;background:currentColor}
-  h1{font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(52px,7.4vw,104px);line-height:.92;letter-spacing:-.02em;color:var(--navy);margin:18px 0 22px}
-  h1 em{color:var(--red)}
-  .lede{font-size:19px;line-height:1.55;max-width:470px;color:#33405f}
-  .hero .ctas{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
-  .pledge-pill{margin-top:34px;display:inline-flex;align-items:center;gap:12px;border:1.5px dashed var(--navy);border-radius:14px;padding:12px 18px;font-size:14px}
-  .pledge-pill b{font-family:"Alfa Slab One";font-size:26px;color:var(--red);font-weight:400}
-  .stage{position:relative;aspect-ratio:1/1.02;display:grid;place-items:center}
-  .stage .disc{position:absolute;inset:6%;border-radius:50%;background:var(--navy)}
-  .stage .ring{position:absolute;inset:0;animation:spin 28s linear infinite}
-  @keyframes spin{to{transform:rotate(360deg)}}
-  .shirt{position:relative;width:86%;transition:transform .15s ease-out;filter:drop-shadow(0 30px 30px rgba(0,0,0,.28))}
-  .shirt svg{width:100%;display:block}
-  .shirt .mark{position:absolute;left:50%;top:28%;width:46%;transform:translateX(-50%)}
-  @media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.stage{max-width:520px;margin:0 auto}}
+  .hero{position:relative;display:grid;grid-template-columns:1fr 1fr;height:min(92vh,940px);background:var(--wash)}
+  .hero figure{overflow:hidden}
+  .hero img{transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+  .hero:hover img{transform:scale(1.02)}
+  .hero .copy{position:absolute;left:0;right:0;bottom:0;padding-top:120px;padding-bottom:56px;color:#fff;
+    background:linear-gradient(to top,rgba(0,0,0,.55),rgba(0,0,0,0))}
+  .hero h1{font-weight:800;font-size:clamp(44px,7.2vw,112px);line-height:.9;letter-spacing:-.035em;text-transform:uppercase;margin:12px 0 26px}
+  .btns{display:flex;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 26px;border-radius:999px;font-size:14px;font-weight:600;transition:background .2s,color .2s,opacity .2s}
+  .btn.w{background:#fff;color:var(--ink)} .btn.w:hover{opacity:.82}
+  .btn.o{border:1px solid rgba(255,255,255,.9);color:#fff} .btn.o:hover{background:#fff;color:var(--ink)}
+  .btn.k{background:var(--ink);color:#fff;width:100%;height:56px;font-size:15px} .btn.k:hover{background:#333}
+  @media (max-width:720px){.hero{grid-template-columns:1fr;height:82vh}.hero figure:last-of-type{display:none}}
 
-  /* marquee */
-  .marquee{background:var(--navy);color:var(--cream);overflow:hidden;border-block:1.5px solid var(--navy);transform:rotate(-1.2deg);margin:40px -20px}
-  .marquee div{display:flex;gap:48px;white-space:nowrap;padding:16px 0;width:max-content;animation:slide 30s linear infinite;
-    font-family:"Alfa Slab One";font-size:26px;letter-spacing:.06em}
-  .marquee span:nth-child(even){color:var(--pink)}
-  @keyframes slide{to{transform:translateX(-50%)}}
+  /* section heads */
+  .sh{display:flex;justify-content:space-between;align-items:flex-end;padding-top:88px;padding-bottom:28px;gap:24px}
+  .sh h2{font-weight:600;font-size:clamp(26px,2.6vw,36px);letter-spacing:-.02em}
+  .sh a{font-size:13px;font-weight:500;border-bottom:1px solid currentColor;padding-bottom:2px}
 
-  section{padding:96px 0}
-  h2{font-family:"DM Serif Display",serif;font-weight:400;font-size:clamp(40px,5vw,68px);line-height:1;color:var(--navy);letter-spacing:-.01em}
-  h2 em{color:var(--red)}
-  .sec-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:48px;flex-wrap:wrap}
-  .sec-head p{max-width:420px;font-size:17px;line-height:1.55;color:#33405f}
+  /* shop grid */
+  .grid{display:grid;grid-template-columns:repeat(5,1fr);gap:4px}
+  .card .ph{aspect-ratio:4/5;background:var(--wash);overflow:hidden;position:relative}
+  .card .ph img{position:absolute;inset:0;transition:opacity .45s}
+  .card .ph img.alt{opacity:0}
+  .card:hover .ph img.alt{opacity:1}
+  .card .meta{padding:14px 2px 0;font-size:14px}
+  .card .meta b{font-weight:500;display:block}
+  .card .meta span{color:var(--mute)}
+  @media (max-width:980px){.grid{grid-template-columns:repeat(5,72vw);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.card{scroll-snap-align:start}}
 
-  /* manifesto */
-  .manifesto .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-  .card{background:var(--paper);border:1.5px solid var(--navy);border-radius:22px;padding:30px;position:relative;transition:transform .25s}
-  .card:hover{transform:translateY(-6px) rotate(-.6deg)}
-  .card .num{font-family:"Alfa Slab One";font-size:56px;color:var(--navy);-webkit-text-stroke:0;opacity:.12;position:absolute;right:20px;top:10px}
-  .card h3{font-family:"DM Serif Display";font-weight:400;font-size:30px;color:var(--navy);margin-bottom:10px}
-  .card p{line-height:1.6;color:#33405f}
-  @media (max-width:860px){.manifesto .grid{grid-template-columns:1fr}}
+  /* product */
+  .pdp{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(340px,1fr);gap:56px;padding-top:88px}
+  .gal{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+  .gal figure{aspect-ratio:4/5;background:var(--wash);overflow:hidden}
+  .gal img{transition:opacity .3s}
+  .gal.swap img{opacity:0}
+  .info{position:sticky;top:96px;align-self:start;padding-bottom:40px}
+  .info .cap{color:var(--mute)}
+  .info h1{font-weight:600;font-size:28px;letter-spacing:-.02em;margin:10px 0 4px;line-height:1.15}
+  .info .sub{color:var(--mute)}
+  .info .price{font-size:18px;font-weight:500;margin:18px 0 30px}
+  .lbl{display:flex;justify-content:space-between;font-size:14px;font-weight:500;margin-bottom:12px}
+  .lbl span{color:var(--mute);font-weight:400}
+  .sw{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-bottom:30px}
+  .sw button{aspect-ratio:4/5;background:var(--wash);border-radius:4px;overflow:hidden;outline:1px solid transparent;outline-offset:-1px;transition:outline-color .2s}
+  .sw button:hover{outline-color:#bbb}
+  .sw button.on{outline:2px solid var(--ink);outline-offset:-2px}
+  .sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:22px}
+  .sizes span{display:grid;place-items:center;height:48px;border:1px solid var(--line);border-radius:4px;font-size:14px;color:#333}
+  .note{font-size:13px;color:var(--mute);margin-top:12px;text-align:center}
+  details{border-top:1px solid var(--line)}
+  details:last-of-type{border-bottom:1px solid var(--line)}
+  .acc{margin-top:36px}
+  summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;padding:20px 0;font-size:16px;font-weight:500}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-weight:300;font-size:22px;line-height:1}
+  details[open] summary::after{content:"–"}
+  details .body{padding:0 0 22px;color:#3a3a3a;font-size:14px;line-height:1.65}
+  details ul{padding-left:18px}
+  table{width:100%;border-collapse:collapse;font-size:13px;margin-top:6px}
+  td,th{padding:7px 0;border-bottom:1px solid var(--line);text-align:left;font-weight:400}
+  th{color:var(--mute)}
+  @media (max-width:980px){.pdp{grid-template-columns:1fr;gap:28px}.info{position:static}
+    .gal{display:grid;grid-template-columns:repeat(6,82vw);overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1 * max(24px,4vw));padding:0 max(24px,4vw)}
+    .gal figure{scroll-snap-align:start}}
 
-  /* drop */
-  .drop{background:var(--navy);color:var(--cream);border-radius:40px;margin:0 16px}
-  .drop h2{color:var(--cream)} .drop h2 em{color:var(--pink)}
-  .drop .sec-head p{color:#c9d0e2}
-  .product{display:grid;grid-template-columns:1.1fr 1fr;gap:48px;align-items:center}
-  .product .viewer{background:var(--shirtbg,#e7e2d6);border-radius:28px;padding:30px;position:relative;transition:background .4s}
-  .product .viewer .shirt{width:100%;margin:0 auto}
-  .tag{position:absolute;top:22px;left:22px;background:var(--red);color:#fff;font-weight:700;font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:8px 14px;border-radius:999px;transform:rotate(-4deg);z-index:2}
-  .info h3{font-family:"DM Serif Display";font-weight:400;font-size:44px;line-height:1}
-  .price{font-family:"Alfa Slab One";font-size:34px;color:var(--pink);margin:14px 0 6px}
-  .price small{font-family:"DM Sans";font-size:14px;color:#c9d0e2;letter-spacing:.04em}
-  .label{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#c9d0e2;margin:26px 0 12px}
-  .swatches{display:flex;gap:12px}
-  .sw{width:44px;height:44px;border-radius:50%;border:3px solid transparent;outline:1.5px solid rgba(255,255,255,.35);cursor:pointer;transition:transform .2s}
-  .sw:hover{transform:scale(1.1)}
-  .sw.on{border-color:var(--navy);outline:2px solid var(--cream)}
-  .sizes{display:flex;gap:10px;flex-wrap:wrap}
-  .sz{min-width:54px;padding:12px 0;border-radius:12px;border:1.5px solid rgba(250,244,230,.4);background:none;color:var(--cream);font:700 14px "DM Sans";cursor:pointer}
-  .sz.on,.sz:hover{background:var(--cream);color:var(--navy)}
-  .drop .btn{background:var(--pink);color:var(--navy);box-shadow:4px 4px 0 var(--cream);margin-top:30px}
-  .drop .btn:hover{box-shadow:6px 6px 0 var(--cream)}
-  .specs{margin-top:28px;display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;font-size:14px;color:#c9d0e2}
-  .specs li{list-style:none;padding-left:18px;position:relative}
-  .specs li::before{content:"✦";position:absolute;left:0;color:var(--pink);font-size:11px;top:2px}
-  @media (max-width:860px){.product{grid-template-columns:1fr}}
+  /* lookbook */
+  .look{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:auto auto;gap:4px}
+  .look figure{background:var(--wash);overflow:hidden;position:relative}
+  .look figure:first-child{grid-row:span 2}
+  .look figure:not(:first-child){aspect-ratio:1/1}
+  .look figcaption{position:absolute;left:12px;bottom:12px;background:#fff;color:var(--ink);padding:6px 10px;border-radius:2px}
+  @media (max-width:720px){.look{grid-template-columns:1fr 1fr}.look figure:first-child{grid-column:span 2;grid-row:auto;aspect-ratio:4/5}}
 
-  /* money */
-  .money .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-  .big100{font-family:"Alfa Slab One";font-size:clamp(130px,19vw,260px);line-height:.8;color:var(--red);letter-spacing:-.03em;margin-top:28px}
-  .big100 span{font-size:.45em;vertical-align:top}
-  .flow{display:flex;flex-direction:column;gap:14px}
-  .step{display:flex;gap:18px;align-items:flex-start;padding:20px 22px;border:1.5px solid var(--navy);border-radius:18px;background:var(--paper)}
-  .step .dot{flex:none;width:42px;height:42px;border-radius:50%;background:var(--navy);color:var(--cream);display:grid;place-items:center;font-family:"Alfa Slab One"}
-  .step h4{font-size:17px;color:var(--navy);margin-bottom:4px}
-  .step p{font-size:15px;line-height:1.5;color:#33405f}
-  .bar{margin-top:26px;height:22px;border-radius:999px;border:1.5px solid var(--navy);overflow:hidden;display:flex;font-size:11px;font-weight:700;letter-spacing:.1em}
-  .bar div{display:grid;place-items:center;color:var(--cream)}
-  .barkey{display:flex;justify-content:space-between;font-size:13px;margin-top:8px;color:#33405f}
-  @media (max-width:860px){.money .split{grid-template-columns:1fr}}
+  /* cause */
+  .cause{display:grid;grid-template-columns:1fr 1fr;margin-top:88px;background:var(--wash)}
+  .cause figure{aspect-ratio:1/1}
+  .cause .t{padding:clamp(32px,6vw,96px);align-self:center;max-width:620px}
+  .cause h2{font-weight:600;font-size:clamp(30px,3.4vw,48px);letter-spacing:-.025em;line-height:1.05;margin:14px 0 20px}
+  .cause h2 em{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:1.12em;letter-spacing:0}
+  .cause p{color:#3a3a3a;font-size:16px;line-height:1.65;max-width:460px}
+  .split{margin-top:30px;border-top:1px solid #d6d6d2}
+  .split div{display:flex;justify-content:space-between;padding:13px 0;border-bottom:1px solid #d6d6d2;font-size:14px}
+  .split div:last-child{font-weight:600}
+  @media (max-width:820px){.cause{grid-template-columns:1fr}}
 
-  /* faq */
-  details{border-bottom:1.5px solid var(--navy);padding:22px 0}
-  summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;font-family:"DM Serif Display";font-size:26px;color:var(--navy)}
-  summary::after{content:"+";font-family:"DM Sans";transition:transform .25s}
-  details[open] summary::after{transform:rotate(45deg)}
-  details p{margin-top:12px;line-height:1.6;max-width:720px;color:#33405f}
+  footer{background:var(--ink);color:#bdbdbd;margin-top:0;padding-top:64px;padding-bottom:40px;font-size:13px}
+  footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;padding-bottom:56px;border-bottom:1px solid #262626}
+  footer .mark{color:#fff;font-size:28px;display:block;margin-bottom:14px}
+  footer h4{color:#fff;font-weight:600;font-size:12px;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px}
+  footer li{list-style:none;margin-bottom:8px} footer li a:hover{color:#fff}
+  footer .legal{display:flex;justify-content:space-between;gap:24px;padding-top:24px;flex-wrap:wrap;color:#8a8a8a;font-size:12px}
+  @media (max-width:720px){footer .cols{grid-template-columns:1fr 1fr}footer .cols>div:first-child{grid-column:span 2}}
 
-  /* join */
-  .join{text-align:center}
-  .join .mark-big{width:min(560px,90%);margin:0 auto 30px;display:block;filter:drop-shadow(0 12px 0 rgba(24,39,76,.15))}
-  footer{background:var(--ink);color:#aab3c9;padding:40px 0;font-size:13px}
-  footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-  footer b{color:var(--cream);font-family:"Alfa Slab One";font-weight:400;font-size:18px;letter-spacing:.05em}
-
-  .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s, transform .8s}
-  .reveal.in{opacity:1;transform:none}
-  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+  .grid,.gal{scrollbar-width:none}
+  .grid::-webkit-scrollbar,.gal::-webkit-scrollbar{display:none}
+  .fade{opacity:0;transform:translateY(14px);transition:opacity .9s ease,transform .9s ease}
+  .fade.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){*{transition:none!important}.fade{opacity:1;transform:none}}
 </style>
 </head>
 <body>
 
-<svg width="0" height="0" style="position:absolute">
-  <defs>
-    <symbol id="sweat" viewBox="0 0 600 560">
-      <!-- body + sleeves -->
-      <path d="M210 40 Q300 70 390 40 L470 70 Q520 90 540 150 L590 400 Q595 425 572 432 L520 446 Q500 450 494 428 L455 250 L452 520 Q452 540 432 540 L168 540 Q148 540 148 520 L145 250 L106 428 Q100 450 80 446 L28 432 Q5 425 10 400 L60 150 Q80 90 130 70 Z"
-            fill="currentColor"/>
-      <!-- shading -->
-      <path d="M145 250 L148 520 Q148 540 168 540 L200 540 L190 260 Z" fill="#000" opacity=".06"/>
-      <path d="M455 250 L452 520 Q452 540 432 540 L400 540 L410 260 Z" fill="#000" opacity=".08"/>
-      <!-- mock neck -->
-      <path d="M210 40 Q300 70 390 40 L388 8 Q300 30 212 8 Z" fill="currentColor"/>
-      <path d="M212 8 Q300 30 388 8" fill="none" stroke="#000" stroke-opacity=".18" stroke-width="3"/>
-      <path d="M210 40 Q300 70 390 40" fill="none" stroke="#000" stroke-opacity=".15" stroke-width="3"/>
-      <!-- rib cuffs & hem -->
-      <path d="M150 505 L450 505" stroke="#000" stroke-opacity=".14" stroke-width="3"/>
-      <path d="M30 410 L88 426 M512 426 L570 410" stroke="#000" stroke-opacity=".14" stroke-width="3"/>
-      <!-- seams -->
-      <path d="M130 70 Q145 160 145 250 M470 70 Q455 160 455 250" fill="none" stroke="#000" stroke-opacity=".1" stroke-width="2.5"/>
-    </symbol>
-  </defs>
-</svg>
+<div class="bar cap">Drop 001 — Limited run · Profits donated</div>
 
-<nav>
-  <div class="wrap">
-    <a class="logo" href="#">HAMZA</a>
-    <ul>
-      <li><a href="#movement">Movement</a></li>
-      <li><a href="#drop">The Drop</a></li>
-      <li><a href="#money">The Money</a></li>
-      <li><a href="#faq">FAQ</a></li>
-    </ul>
-    <a class="btn" href="#drop">Shop</a>
-  </div>
-</nav>
-
-<header class="hero">
-  <div class="wrap">
-    <div>
-      <span class="kicker">Drop 001 · Athens, GA</span>
-      <h1>Wear the<br><em>movement.</em></h1>
-      <p class="lede">The HAMZA varsity sweatshirt: heavyweight fleece, arched varsity letters, made for anyone who's riding with Parke.</p>
-      <div class="ctas">
-        <a class="btn" href="#drop">Get the sweatshirt →</a>
-        <a class="btn ghost" href="#money">Where the money goes</a>
-      </div>
-      <div class="pledge-pill"><b>100%</b> of profits donated to support Parke.</div>
-    </div>
-    <div class="stage" id="stage">
-      <div class="disc"></div>
-      <svg class="ring" viewBox="0 0 200 200" aria-hidden="true">
-        <defs><path id="circ" d="M100,100 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0"/></defs>
-        <text font-family="DM Sans" font-weight="700" font-size="9.2" letter-spacing="3.4" fill="#18274c">
-          <textPath href="#circ">THE MOVEMENT FOR PARKE ✦ HAMZA ✦ EST. 2026 ✦ 100% DONATED ✦</textPath>
-        </text>
-      </svg>
-      <div class="shirt" id="heroShirt" style="color:#a3a6aa">
-        <svg viewBox="0 0 600 560"><use href="#sweat"/></svg>
-        <img class="mark" src="assets/hamza-mark.png" alt="HAMZA varsity lettering">
-      </div>
-    </div>
+<header>
+  <div class="in pad">
+    <nav><a href="#shop">Shop</a><a href="#lookbook">Lookbook</a><a href="#cause">Cause</a></nav>
+    <a class="mark" href="#">HAMZA</a>
+    <div class="hdr-r"><a href="#product">Size guide</a><a href="https://hamza-movement.printify.me/product/35320464" target="_blank" rel="noopener">Bag</a></div>
   </div>
 </header>
 
-<div class="marquee" aria-hidden="true"><div>
-  <span>HAMZA</span><span>✦ FOR PARKE ✦</span><span>100% DONATED</span><span>✦ EST. 2026 ✦</span><span>WEAR THE MOVEMENT</span><span>✦ DROP 001 ✦</span>
-  <span>HAMZA</span><span>✦ FOR PARKE ✦</span><span>100% DONATED</span><span>✦ EST. 2026 ✦</span><span>WEAR THE MOVEMENT</span><span>✦ DROP 001 ✦</span>
-</div></div>
+<section class="hero">
+  <figure><img src="img/sand-lifestyle-2.jpg" alt="Model wearing the HAMZA crewneck in Sand" fetchpriority="high"></figure>
+  <figure><img src="img/maroon-person-2.jpg" alt="Model wearing the HAMZA crewneck in Maroon" fetchpriority="high"></figure>
+  <div class="copy pad">
+    <div class="cap">Drop 001 · Athens, GA</div>
+    <h1>Varsity<br>Crewneck</h1>
+    <div class="btns"><a class="btn w" href="#product">Shop now</a><a class="btn o" href="#lookbook">Lookbook</a></div>
+  </div>
+</section>
 
-<section class="manifesto" id="movement">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <h2>Pick a side.<br><em>We picked Parke.</em></h2>
-      <p>Some people want to start something new. We're backing the sweatshirt that started it all, and every sale proves it.</p>
+<section id="shop" class="pad">
+  <div class="sh fade"><h2>Shop the drop</h2><a href="#product">View product</a></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="product" class="pdp pad">
+  <div class="gal" id="gal"></div>
+  <aside class="info">
+    <div class="cap">Drop 001</div>
+    <h1>HAMZA Varsity Crewneck</h1>
+    <div class="sub">Unisex heavyweight sweatshirt</div>
+    <div class="price">$55</div>
+
+    <div class="lbl">Color <span id="cname">Sand</span></div>
+    <div class="sw" id="sw"></div>
+
+    <div class="lbl" style="margin-bottom:24px">Sizes S–3XL <span>Pick your size at checkout</span></div>
+
+    <a class="btn k" id="buy" href="https://hamza-movement.printify.me/product/35320464" target="_blank" rel="noopener">Buy now — $55</a>
+    <p class="note">Secure checkout through Printify. Printed to order.</p>
+
+    <div class="acc">
+      <details open><summary>Details</summary><div class="body"><ul>
+        <li>Arched varsity HAMZA graphic, printed on the chest</li>
+        <li>Gildan 18000 heavy blend fleece, 50% cotton / 50% polyester</li>
+        <li>Ribbed collar, cuffs and hem</li>
+        <li>Machine wash cold, tumble dry low</li></ul></div></details>
+      <details><summary>Size &amp; fit</summary><div class="body">Classic unisex fit. Take your usual size, or size up for a looser look.
+        <table><tr><th>Size</th><th>Chest width</th><th>Length</th></tr>
+        <tr><td>S</td><td>20 in</td><td>27 in</td></tr><tr><td>M</td><td>22 in</td><td>28 in</td></tr>
+        <tr><td>L</td><td>24 in</td><td>29 in</td></tr><tr><td>XL</td><td>26 in</td><td>30 in</td></tr>
+        <tr><td>2XL</td><td>28 in</td><td>31 in</td></tr><tr><td>3XL</td><td>30 in</td><td>32 in</td></tr></table></div></details>
+      <details><summary>Shipping</summary><div class="body">Each piece is printed when you order. Most US orders arrive within 1–2 weeks. Shipping is calculated at checkout.</div></details>
+      <details><summary>Where the money goes</summary><div class="body">After production and shipping, every dollar of profit from Drop 001 is donated to Parke. <a href="#cause" style="text-decoration:underline">See the breakdown</a>.</div></details>
     </div>
-    <div class="grid">
-      <div class="card reveal"><span class="num">01</span><h3>Loyalty</h3><p>Parke made the mockneck the thing to wear. This movement is for everyone who already knows that.</p></div>
-      <div class="card reveal"><span class="num">02</span><h3>Every dollar</h3><p>Nobody gets paid from this. After Printify's production and shipping costs, the rest goes to Parke.</p></div>
-      <div class="card reveal"><span class="num">03</span><h3>Wear it loud</h3><p>Arched varsity letters across the chest. You'll be seen from across Tate Plaza.</p></div>
+  </aside>
+</section>
+
+<section id="lookbook" class="pad">
+  <div class="sh fade"><h2>Lookbook</h2><a href="#product">Shop the look</a></div>
+  <div class="look">
+    <figure><img src="img/sand-lifestyle-3.jpg" alt="" loading="lazy"><figcaption class="cap">Sand</figcaption></figure>
+    <figure><img src="img/pink-lifestyle.jpg" alt="" loading="lazy"><figcaption class="cap">Light Pink</figcaption></figure>
+    <figure><img src="img/blue-person-4.jpg" alt="" loading="lazy"><figcaption class="cap">Light Blue</figcaption></figure>
+    <figure><img src="img/grey-person-3.jpg" alt="" loading="lazy"><figcaption class="cap">Sport Grey</figcaption></figure>
+    <figure><img src="img/maroon-folded.jpg" alt="" loading="lazy"><figcaption class="cap">Maroon</figcaption></figure>
+  </div>
+</section>
+
+<section id="cause" class="cause">
+  <figure><img src="img/pink-lifestyle-2.jpg" alt="Model wearing the HAMZA crewneck in Light Pink" loading="lazy"></figure>
+  <div class="t fade">
+    <div class="cap" style="color:var(--mute)">The cause</div>
+    <h2>Every dollar of profit goes to <em>Parke.</em></h2>
+    <p>No one behind HAMZA keeps a cent. Printify takes what it costs to make and ship your crewneck. Everything left over is donated when the drop closes, and we'll post the final total here.</p>
+    <div class="split">
+      <div><span>Crewneck price</span><span>$55</span></div>
+      <div><span>Production &amp; shipping (Printify, approx.)</span><span>−$25</span></div>
+      <div><span>Donated per crewneck (approx.)</span><span>$30</span></div>
     </div>
   </div>
 </section>
 
-<section class="drop" id="drop">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <h2>Drop <em>001.</em></h2>
-      <p>Made to order by Printify, so nothing goes to waste. Pick your color and size.</p>
-    </div>
-    <div class="product reveal">
-      <div class="viewer" id="viewer">
-        <span class="tag">For Parke</span>
-        <div class="shirt" id="prodShirt" style="color:#a3a6aa">
-          <svg viewBox="0 0 600 560"><use href="#sweat"/></svg>
-          <img class="mark" src="assets/hamza-mark.png" alt="">
-        </div>
-      </div>
-      <div class="info">
-        <h3>The HAMZA<br>Varsity Sweatshirt</h3>
-        <div class="price">$55 <small>· profits → Parke</small></div>
-        <div class="label">Color — <span id="colorName">Sport Grey</span></div>
-        <div class="swatches" id="swatches">
-          <button class="sw on" style="background:#a3a6aa" data-c="#a3a6aa" data-bg="#e7e2d6" data-n="Sport Grey" aria-label="Sport Grey"></button>
-          <button class="sw" style="background:#e4c6d4" data-c="#e4c6d4" data-bg="#fbe3e9" data-n="Light Pink" aria-label="Light Pink"></button>
-          <button class="sw" style="background:#dcd2be" data-c="#dcd2be" data-bg="#d9cfb8" data-n="Sand" aria-label="Sand"></button>
-          <button class="sw" style="background:#a4b3c9" data-c="#a4b3c9" data-bg="#e2e7ef" data-n="Light Blue" aria-label="Light Blue"></button>
-          <button class="sw" style="background:#5b2b42" data-c="#5b2b42" data-bg="#e8cfd1" data-n="Maroon" aria-label="Maroon"></button>
-        </div>
-        <div class="label">Size</div>
-        <div class="sizes" id="sizes">
-          <button class="sz">S</button><button class="sz on">M</button><button class="sz">L</button><button class="sz">XL</button><button class="sz">2XL</button><button class="sz">3XL</button>
-        </div>
-        <!-- Checkout is handled by the Printify Pop-Up Store -->
-        <a class="btn" id="buy" href="https://hamza-movement.printify.me/product/35320464" data-store="https://hamza-movement.printify.me/product/35320464" target="_blank" rel="noopener">Buy now →</a>
-        <ul class="specs">
-          <li>Heavyweight cotton/poly fleece</li><li>Relaxed, oversized fit</li>
-          <li>Printed on demand</li><li>Ships in about 1 to 2 weeks</li>
-        </ul>
-      </div>
-    </div>
+<footer class="pad">
+  <div class="cols">
+    <div><span class="mark">HAMZA</span>Drop 001. Est. 2026, Athens, GA.</div>
+    <div><h4>Shop</h4><ul><li><a href="#product">Varsity Crewneck</a></li><li><a href="#lookbook">Lookbook</a></li><li><a href="https://hamza-movement.printify.me/product/35320464" target="_blank" rel="noopener">Checkout</a></li></ul></div>
+    <div><h4>Info</h4><ul><li><a href="#cause">The cause</a></li><li><a href="#product">Size guide</a></li><li><a href="#product">Shipping</a></li></ul></div>
   </div>
-</section>
-
-<section class="money" id="money">
-  <div class="wrap split">
-    <div class="reveal">
-      <span class="kicker">Where the money goes</span>
-      <div class="big100">100<span>%</span></div>
-      <h2 style="margin-top:14px">of profits,<br><em>donated to Parke.</em></h2>
-      <div class="bar" aria-label="Price breakdown">
-        <div style="width:46%;background:var(--navy)">~$25 MAKE + SHIP</div>
-        <div style="width:54%;background:var(--red)">~$30 → PARKE</div>
-      </div>
-      <div class="barkey"><span>Printify's costs (approx.)</span><span>Everything else → Parke</span></div>
-    </div>
-    <div class="flow reveal">
-      <div class="step"><div class="dot">1</div><div><h4>You order</h4><p>You buy a HAMZA sweatshirt from the official store.</p></div></div>
-      <div class="step"><div class="dot">2</div><div><h4>Printify makes it</h4><p>Part of the price pays Printify to print and ship your sweatshirt. That's the only cost.</p></div></div>
-      <div class="step"><div class="dot">3</div><div><h4>The profit is set aside</h4><p>Every dollar of profit is tracked. Nobody keeps any of it.</p></div></div>
-      <div class="step"><div class="dot">4</div><div><h4>It all goes to Parke</h4><p>When the drop closes, 100% of the profit is donated in support of Parke, and we post the total here.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap">
-    <h2 class="reveal" style="margin-bottom:30px">Questions</h2>
-    <details><summary>Is this official Parke merch?</summary><p>No. HAMZA is an independent, fan-run movement. It isn't affiliated with or endorsed by PARKE or Chelsea Parke. We just love the brand.</p></details>
-    <details><summary>Where exactly does my money go?</summary><p>Printify takes its cost to make and ship your sweatshirt. All profit after that is donated in support of Parke. Nobody running this movement keeps any of it.</p></details>
-    <details><summary>When will it ship?</summary><p>Each sweatshirt is printed to order. Most orders arrive within about 1 to 2 weeks.</p></details>
-    <details><summary>How does it fit?</summary><p>Relaxed and slightly oversized. Size down if you want a closer fit.</p></details>
-  </div>
-</section>
-
-<section class="join">
-  <div class="wrap reveal">
-    <img class="mark-big" src="assets/hamza-mark.png" alt="HAMZA — The Movement for Parke">
-    <a class="btn" href="#drop">Join the movement →</a>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap">
-    <div><b>HAMZA</b><br>The Movement for Parke · Est. 2026</div>
-    <div style="max-width:520px">Fan-made and independent. Not affiliated with, sponsored by, or endorsed by PARKE or Chelsea Parke. "PARKE" is a trademark of its owner.</div>
-  </div>
+  <div class="legal"><span>© 2026 HAMZA</span><span>Independent and fan-made. Not affiliated with or endorsed by PARKE.</span></div>
 </footer>
 
 <script>
-  // color swatches
-  const prod = document.getElementById('prodShirt'), hero = document.getElementById('heroShirt'), viewer = document.getElementById('viewer');
-  document.getElementById('swatches').addEventListener('click', e => {
-    const b = e.target.closest('.sw'); if (!b) return;
-    document.querySelectorAll('.sw').forEach(s => s.classList.toggle('on', s === b));
-    prod.style.color = b.dataset.c; viewer.style.setProperty('--shirtbg', b.dataset.bg);
-    document.getElementById('colorName').textContent = b.dataset.n;
-  });
-  document.getElementById('sizes').addEventListener('click', e => {
-    const b = e.target.closest('.sz'); if (!b) return;
-    document.querySelectorAll('.sz').forEach(s => s.classList.toggle('on', s === b));
-  });
-  // hero shirt cycles colors
-  const cycle = ['#a3a6aa', '#e4c6d4', '#dcd2be', '#a4b3c9', '#5b2b42']; let ci = 0;
-  hero.style.transition = 'color .8s, transform .15s ease-out';
-  setInterval(() => { ci = (ci + 1) % cycle.length; hero.style.color = cycle[ci]; }, 2600);
-  // tilt
-  const stage = document.getElementById('stage');
-  stage.addEventListener('mousemove', e => {
-    const r = stage.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
-    hero.style.transform = `perspective(900px) rotateY(${x * 14}deg) rotateX(${-y * 10}deg)`;
-  });
-  stage.addEventListener('mouseleave', () => hero.style.transform = '');
-  // buy button
-  const buy = document.getElementById('buy');
-  buy.addEventListener('click', e => { if (!buy.dataset.store) { e.preventDefault(); buy.textContent = 'Dropping soon ✦'; } else buy.href = buy.dataset.store; });
-  // reveal on scroll
-  const io = new IntersectionObserver(es => es.forEach(en => en.isIntersecting && en.target.classList.add('in')), { threshold: .15 });
-  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  const COLORS = [
+    {k:'sand',   n:'Sand'},
+    {k:'grey',   n:'Sport Grey'},
+    {k:'pink',   n:'Light Pink'},
+    {k:'blue',   n:'Light Blue'},
+    {k:'maroon', n:'Maroon'},
+  ];
+  const SHOTS = ['person-1','front','person-2','back','lifestyle-2','folded'];
+  const img = (c, s) => `img/${c}-${s}.jpg`;
+
+  // shop grid
+  document.getElementById('grid').innerHTML = COLORS.map(c => `
+    <a class="card fade" href="#product" data-c="${c.k}">
+      <div class="ph"><img src="${img(c.k,'front')}" alt="HAMZA crewneck in ${c.n}" loading="lazy"><img class="alt" src="${img(c.k,'person-1')}" alt="" loading="lazy"></div>
+      <div class="meta"><b>HAMZA Varsity Crewneck</b><span>${c.n} · $55</span></div>
+    </a>`).join('');
+
+  // swatches + gallery
+  const sw = document.getElementById('sw'), gal = document.getElementById('gal');
+  sw.innerHTML = COLORS.map(c => `<button data-c="${c.k}" aria-label="${c.n}"><img src="${img(c.k,'front')}" alt=""></button>`).join('');
+  gal.innerHTML = SHOTS.map(() => '<figure><img alt=""></figure>').join('');
+  function setColor(k, animate){
+    const c = COLORS.find(x => x.k === k);
+    document.getElementById('cname').textContent = c.n;
+    sw.querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.c === k));
+    const apply = () => gal.querySelectorAll('img').forEach((im, i) => { im.src = img(k, SHOTS[i]); im.alt = `HAMZA crewneck in ${c.n}`; });
+    if (!animate) return apply();
+    gal.classList.add('swap'); setTimeout(() => { apply(); gal.classList.remove('swap'); }, 250);
+  }
+  sw.addEventListener('click', e => { const b = e.target.closest('button'); if (b) setColor(b.dataset.c, true); });
+  document.getElementById('grid').addEventListener('click', e => { const a = e.target.closest('.card'); if (a) setColor(a.dataset.c, false); });
+  setColor('sand', false);
+
+  // preload other colors' gallery shots after load
+  addEventListener('load', () => COLORS.forEach(c => SHOTS.forEach(s => { const i = new Image(); i.src = img(c.k, s); })));
+
+  const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('in')), {threshold:.12});
+  document.querySelectorAll('.fade').forEach(el => io.observe(el));
 </script>
 </body>
 </html>
